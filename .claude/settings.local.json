@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c:*)",
+      "Bash(pip install:*)",
+      "Bash(python itau_to_ofx.py:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
